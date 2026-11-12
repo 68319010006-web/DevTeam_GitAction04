@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>จัดการสมาชิก - ระบบรับสมัครงานวิ่ง</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-header">
+        <div class="header-content">
+            <div class="badge"><i class="fa-solid fa-person-running"></i> SIVC RUN SYSTEM</div>
+            <h1>ระบบรับสมัครงานวิ่ง</h1>
+            <p>วิทยาลัยอาชีวศึกษาสิงห์บุรี</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link"><i class="fa-solid fa-file-signature"></i> สมัครวิ่ง</a></li>
+            <li><a href="list.html" class="nav-link"><i class="fa-solid fa-users"></i> รายชื่อผู้สมัคร</a></li>
+            <li><a href="summary.html" class="nav-link"><i class="fa-solid fa-chart-pie"></i> สรุปผล</a></li>
+            <li><a href="members.html" class="nav-link active"><i class="fa-solid fa-user-gear"></i> จัดการสมาชิก</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="card">
+            <div class="table-header-bar">
+                <h2 class="table-title">จัดการสมาชิกผู้ดูแลระบบ</h2>
+                <a href="#" class="btn btn-add"><i class="fa-solid fa-user-plus"></i> เพิ่มสมาชิกใหม่</a>
+            </div>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ลำดับ</th>
+                            <th>ชื่อผู้ใช้ (Username)</th>
+                            <th>ชื่อ-นามสกุล</th>
+                            <th>สิทธิ์การใช้งาน</th>
+                            <th>สถานะ</th>
+                            <th>แก้ไข</th>
+                            <th>ลบ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td class="id-text">admin01</td>
+                            <td>ผู้ดูแลระบบหลัก</td>
+                            <td>Admin</td>
+                            <td><span style="color:#0f766e; font-weight:600;">ใช้งานปกติ</span></td>
+                            <td><a href="#" class="btn btn-edit">แก้ไข</a></td>
+                            <td><a href="#" class="btn btn-delete">ลบ</a></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td class="id-text">staff01</td>
+                            <td>เจ้าหน้าที่รับสมัคร</td>
+                            <td>Staff</td>
+                            <td><span style="color:#0f766e; font-weight:600;">ใช้งานปกติ</span></td>
+                            <td><a href="#" class="btn btn-edit">แก้ไข</a></td>
+                            <td><a href="#" class="btn btn-delete">ลบ</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
