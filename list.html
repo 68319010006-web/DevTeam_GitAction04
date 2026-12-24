@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รายชื่อผู้สมัคร - ระบบรับสมัครงานวิ่ง</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-header">
+        <div class="header-content">
+            <div class="badge"><i class="fa-solid fa-person-running"></i> SIVC RUN SYSTEM</div>
+            <h1>ระบบรับสมัครงานวิ่ง</h1>
+            <p>วิทยาลัยอาชีวศึกษาสิงห์บุรี</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link"><i class="fa-solid fa-file-signature"></i> สมัครวิ่ง</a></li>
+            <li><a href="list.html" class="nav-link active"><i class="fa-solid fa-users"></i> รายชื่อผู้สมัคร</a></li>
+            <li><a href="summary.html" class="nav-link"><i class="fa-solid fa-chart-pie"></i> สรุปผล</a></li>
+            <li><a href="members.html" class="nav-link"><i class="fa-solid fa-user-gear"></i> จัดการสมาชิก</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="card">
+            <div class="table-header-bar">
+                <h2 class="table-title">รายชื่อผู้สมัครวิ่ง</h2>
+                <div class="search-toolbar">
+                    <span>ค้นหาด้วย</span>
+                    <select class="form-control">
+                        <option value="">-- กรุณาเลือก --</option>
+                        <option value="name">ชื่อ-นามสกุล</option>
+                        <option value="idcard">เลขบัตรประชาชน</option>
+                        <option value="distance">ประเภทระยะทาง</option>
+                    </select>
+                    <input type="text" class="form-control" placeholder="Search">
+                    <button type="button" class="btn btn-search">Search</button>
+                    <a href="index.html" class="btn btn-add">+ เพิ่มผู้สมัครใหม่</a>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ลำดับ</th>
+                            <th>เลขบัตรประชาชน</th>
+                            <th>คำนำหน้า</th>
+                            <th>ชื่อ-นามสกุล</th>
+                            <th>เบอร์โทร</th>
+                            <th>ขนาดเสื้อ</th>
+                            <th>ประเภทระยะทาง</th>
+                            <th>วันที่สมัคร</th>
+                            <th>แก้ไข</th>
+                            <th>ลบ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>5</td>
+                            <td class="id-text">123456789005</td>
+                            <td>นางสาว</td>
+                            <td>ขวัญชนก สุวรรณสวยมาก</td>
+                            <td>11111</td>
+                            <td>M</td>
+                            <td>5 กิโลเมตร</td>
+                            <td>22/01/2026 16:01</td>
+                            <td><a href="#" class="btn btn-edit">แก้ไข</a></td>
+                            <td><a href="#" class="btn btn-delete">ลบ</a></td>
+                        </tr>
+                        <tr>
+                            <td>49</td>
+                            <td class="id-text">112</td>
+                            <td>นางสาว</td>
+                            <td>น้องแนนนี่</td>
+                            <td>00000000</td>
+                            <td>L</td>
+                            <td>5 กิโลเมตร</td>
+                            <td>22/01/2026 04:35</td>
+                            <td><a href="#" class="btn btn-edit">แก้ไข</a></td>
+                            <td><a href="#" class="btn btn-delete">ลบ</a></td>
+                        </tr>
+                        <tr>
+                            <td>50</td>
+                            <td class="id-text">7777</td>
+                            <td>นางสาว</td>
+                            <td>บุญรอดสุดหล่อ</td>
+                            <td>22222111</td>
+                            <td>L</td>
+                            <td>10 กิโลเมตร</td>
+                            <td>03/01/2026 04:36</td>
+                            <td><a href="#" class="btn btn-edit">แก้ไข</a></td>
+                            <td><a href="#" class="btn btn-delete">ลบ</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
